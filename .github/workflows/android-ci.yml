@@ -25,6 +25,12 @@ jobs:
       - name: Configurar Gradle y caché
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Caché de SDK de Robolectric
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: ${{ runner.os }}-robolectric-sdk-16
+
       - name: Permisos de ejecución para gradlew
         run: chmod +x gradlew
 
