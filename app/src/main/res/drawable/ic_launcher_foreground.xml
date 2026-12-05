@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Borde blanco grueso de sticker para globo verde izquierdo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M29,24 C23.5,24 19,28.2 19,33.5 C19,37 21,40 24,41.6 L22.5,46.8 L28.2,43.8 C28.5,43.8 28.7,43.8 29,43.8 C34.5,43.8 39,39.4 39,33.5 C39,28.2 34.5,24 29,24 Z" />
+    <!-- Globo verde de diálogo arriba a la izquierda -->
+    <path
+        android:fillColor="#25D366"
+        android:pathData="M29,26.2 C24.7,26.2 21.2,29.4 21.2,33.5 C21.2,36.4 23,38.9 25.7,40.1 L24.8,43.6 L28.4,41.5 C28.6,41.5 28.8,41.5 29,41.5 C33.3,41.5 36.8,38 36.8,33.5 C36.8,29.4 33.3,26.2 29,26.2 Z" />
+
+    <!-- Borde blanco grueso para las ondas verdes de sonido a la derecha -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:pathData="M71.5,43.5 A13,13 0 0,1 71.5,64.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:pathData="M77.5,36.5 A21,21 0 0,1 77.5,71.5" />
+
+    <!-- Ondas verdes de sonido -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#25D366"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:pathData="M71.5,43.5 A13,13 0 0,1 71.5,64.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#25D366"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:pathData="M77.5,36.5 A21,21 0 0,1 77.5,71.5" />
+
+    <!-- Borde blanco grueso de la carita amarilla -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,30 A24,24 0 1,0 48,78 A24,24 0 1,0 48,30 Z" />
+
+    <!-- Contorno oscuro sutil interno + cara amarilla -->
+    <path
+        android:fillColor="#FFD233"
+        android:strokeColor="#2B2105"
+        android:strokeWidth="1.4"
+        android:pathData="M48,33 A21,21 0 1,0 48,75 A21,21 0 1,0 48,33 Z" />
+
+    <!-- Ojos felices arqueados -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1B1608"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M36.5,48.5 Q40.5,42.5 44.5,48.5" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1B1608"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M51.5,48.5 Q55.5,42.5 59.5,48.5" />
+
+    <!-- Boca abierta riéndose -->
+    <path
+        android:fillColor="#1B1608"
+        android:pathData="M35.5,54.5 Q48,57 60.5,54.5 C60,64.8 54.8,69.5 48,69.5 C41.2,69.5 36,64.8 35.5,54.5 Z" />
+
+    <!-- Lengua rosa -->
+    <path
+        android:fillColor="#F06277"
+        android:pathData="M41.5,65.2 Q48,60.5 54.5,65.2 C52.8,68 50.5,69.2 48,69.2 C45.5,69.2 43.2,68 41.5,65.2 Z" />
+</vector>

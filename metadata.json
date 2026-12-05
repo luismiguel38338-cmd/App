@@ -1,0 +1,6 @@
+{
+  "name": "Stickers con Audio",
+  "description": "Crea stickers de WhatsApp con audio emparejado y arma packs de 3 a 30 stickers. Por LM Produce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

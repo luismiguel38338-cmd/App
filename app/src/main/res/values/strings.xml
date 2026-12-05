@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Stickers con Audio</string>
+    <string name="app_tagline">Crea stickers que hablan</string>
+    <string name="brand_name">LM Produce</string>
+
+    <!-- Navegación inferior -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_create">Crear</string>
+    <string name="nav_packs">Mis Packs</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- Inicio -->
+    <string name="create_sticker_cta">+ CREAR STICKER</string>
+    <string name="my_stickers_title">MIS STICKERS</string>
+    <string name="see_all">Ver todos</string>
+    <string name="empty_stickers_title">Aún no tienes stickers</string>
+    <string name="empty_stickers_subtitle">Toca «+ CREAR STICKER» para convertir una foto en sticker con audio.</string>
+
+    <!-- Elige tu foto -->
+    <string name="choose_photo_title">ELIGE TU FOTO</string>
+    <string name="take_photo">TOMAR FOTO</string>
+    <string name="gallery">GALERÍA</string>
+    <string name="recent_photos">Recientes</string>
+    <string name="face_tip">Las fotos con caras salen mejor.</string>
+
+    <!-- Editor de sticker -->
+    <string name="editor_title">EDITAR STICKER</string>
+    <string name="tool_crop">Recortar</string>
+    <string name="tool_text">Texto</string>
+    <string name="tool_bg">Fondo</string>
+    <string name="tool_brightness">Brillo</string>
+    <string name="next_add_audio">SIGUIENTE: PONER AUDIO</string>
+
+    <!-- Audio del sticker -->
+    <string name="audio_screen_title">EL AUDIO DE TU STICKER</string>
+    <string name="listen">ESCUCHAR</string>
+    <string name="stop_playback">DETENER</string>
+    <string name="delete">BORRAR</string>
+    <string name="pick_phone_audio">USAR UN AUDIO DE MI TELÉFONO</string>
+    <string name="save_sticker_with_audio">GUARDAR STICKER CON AUDIO</string>
+    <string name="save_sticker_only">GUARDAR STICKER</string>
+
+    <!-- Mi Pack -->
+    <string name="packs_title">MIS PACKS</string>
+    <string name="add_to_whatsapp">AÑADIR A WHATSAPP</string>
+    <string name="share_pack">COMPARTIR PACK</string>
+
+    <!-- Compartir con audio -->
+    <string name="share_audio_title">COMPARTIR CON AUDIO</string>
+
+    <!-- Ajustes -->
+    <string name="settings_title">AJUSTES</string>
+    <string name="setting_max_quality">Calidad máxima de sticker</string>
+    <string name="setting_save_gallery">Guardar copia en la galería</string>
+    <string name="setting_sound_share">Sonido al compartir</string>
+    <string name="setting_max_duration">Duración máxima del audio</string>
+    <string name="setting_backup">Copia de seguridad de mis packs</string>
+    <string name="setting_clear_cache">Borrar caché</string>
+    <string name="setting_about">Acerca de</string>
+</resources>

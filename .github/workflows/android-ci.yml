@@ -1,0 +1,41 @@
+name: Android CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Compilar y probar Stickers con Audio
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar JDK 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Configurar Gradle y caché
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Permisos de ejecución para gradlew
+        run: chmod +x gradlew
+
+      - name: Compilar APK Debug
+        run: ./gradlew assembleDebug
+
+      - name: Ejecutar pruebas unitarias y Robolectric
+        run: ./gradlew testDebugUnitTest
+
+      - name: Subir APK Debug como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: stickers-con-audio-debug-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
