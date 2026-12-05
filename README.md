@@ -36,6 +36,9 @@ Todo se guarda localmente en el teléfono (Room + DataStore + almacenamiento int
 Requisitos: **JDK 17** y Android SDK instalado.
 
 ```bash
+# Generar debug.keystore si aún no existe tras clonar
+base64 -d debug.keystore.base64 > debug.keystore
+
 # Compilar APK de depuración
 ./gradlew assembleDebug
 
@@ -43,4 +46,4 @@ Requisitos: **JDK 17** y Android SDK instalado.
 ./gradlew testDebugUnitTest
 ```
 
-El proyecto incluye el workflow de GitHub Actions en `.github/workflows/android-ci.yml` que ejecuta automáticamente `assembleDebug`, `testDebugUnitTest` y sube el APK resultante como artefacto.
+El proyecto incluye el workflow de GitHub Actions en `.github/workflows/android-ci.yml` que prepara `debug.keystore` automáticamente, ejecuta `assembleDebug` y `testDebugUnitTest`, y sube el APK resultante como artefacto.
