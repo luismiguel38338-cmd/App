@@ -31,7 +31,7 @@ import java.io.File
  * Pruebas unitarias y Robolectric para «Stickers con Audio» (LM Produce).
  */
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [36])
+@Config(sdk = [35])
 class ExampleRobolectricTest {
 
     @Test
